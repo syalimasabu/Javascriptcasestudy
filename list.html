@@ -1,0 +1,70 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>marklist</title>
+</head>
+<body>
+    <h2>School Grade List</h2>
+<button id="show all" onclick="showAll()">Show all</button> <button id="passed">Passed</button> <button id="failed">Failed</button>
+    <table>
+        <th>
+            <tr>
+                <th>Name</th>
+                <th>Grade</th>
+                <th>Status</th>
+            </tr>
+        </th>
+        <tbody id="studentTable"></tbody>
+    </table><br>
+
+
+    <table>
+        <h2>Name of passed students</h2>
+        <th>
+            <tr>
+                <th>Name</th>
+                <th>Grade</th>
+                <th>Status</th>
+            </tr>
+        </th>
+        <tbody id="passedTable"></tbody>
+    </table><br>
+
+    
+    
+
+
+<script src="list.js"></script>
+
+
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <h1>Class Results</h1>
+   <button onclick="showAll()">SHOW ALL</button>
+<button onclick="showPassed()">SHOW PASSED</button>
+<button onclick="showfailed()">SHOW FAILED</button>
+
+<table border="1">
+  <thead>
+    <tr>
+      <th>NAME</th>
+      <th>GRADE</th>
+      <th>STATUS</th>
+    </tr>
+  </thead>
+  <tbody id="table-body"></tbody>
+</table>
+ <script src="list.js"></script>
+</body>
+</html>
